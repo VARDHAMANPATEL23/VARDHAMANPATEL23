@@ -1,0 +1,6 @@
+# >>> agy-memory-bridge: local agent context (not project files) >>>
+.agents/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+# <<< agy-memory-bridge <<<
